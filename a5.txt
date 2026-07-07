@@ -1,7 +1,5 @@
-<<<<<<< HEAD
 git 
 linux
-=======
 hi
 git 
->>>>>>> feature-2
+
