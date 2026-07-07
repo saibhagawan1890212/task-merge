@@ -1,4 +1,8 @@
 hi
+<<<<<<< HEAD
 hello
 git
 
+=======
+linux
+>>>>>>> feature-2

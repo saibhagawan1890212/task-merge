@@ -1,7 +1,4 @@
 hi
-<<<<<<< HEAD
 hello
-=======
 git
 
->>>>>>> feature-1
